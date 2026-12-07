@@ -1,0 +1,242 @@
+[
+  {
+    "type": "single",
+    "question": "Który zestaw zawiera wszystkie sześć pierwiastków biogennych?",
+    "options": [
+      [
+        "C, H, O, N, S, P",
+        true,
+        "To pełny zestaw sześciu pierwiastków biogennych."
+      ],
+      [
+        "C, H, O, Ca, Mg, Fe",
+        false,
+        "Wapń, magnez i żelazo nie należą do podstawowej szóstki."
+      ],
+      [
+        "C, H, O, N, Na, K",
+        false,
+        "Sód i potas nie należą do sześciu pierwiastków biogennych."
+      ],
+      [
+        "C, O, N, S, Cl, P",
+        false,
+        "W zestawie brakuje wodoru, a chlor nie należy do tej szóstki."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Czym różnią się makroelementy od mikroelementów?",
+    "options": [
+      [
+        "Makroelementy występują w większych ilościach, mikroelementy w małych.",
+        true,
+        "To właściwe rozróżnienie obu grup pierwiastków."
+      ],
+      [
+        "Makroelementy występują tylko w kościach.",
+        false,
+        "Makroelementy pełnią różne funkcje w organizmie."
+      ],
+      [
+        "Mikroelementy nie są potrzebne organizmowi.",
+        false,
+        "Mikroelementy są niezbędne do wielu procesów życiowych."
+      ],
+      [
+        "Mikroelementy budują wyłącznie białka.",
+        false,
+        "Mikroelementy regulują różne procesy i czynności życiowe."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Który pierwiastek buduje kości i bierze udział w krzepnięciu krwi?",
+    "options": [
+      [
+        "Magnez (Mg)",
+        false,
+        "Magnez wspiera pracę serca, mięśni i enzymów."
+      ],
+      [
+        "Wapń (Ca)",
+        true,
+        "Wapń buduje kości i uczestniczy w krzepnięciu krwi."
+      ],
+      [
+        "Żelazo (Fe)",
+        false,
+        "Żelazo wchodzi w skład hemoglobiny."
+      ],
+      [
+        "Jod (I)",
+        false,
+        "Jod jest składnikiem hormonów tarczycy."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Z jakich podstawowych jednostek zbudowane są białka?",
+    "options": [
+      [
+        "Z glukozy",
+        false,
+        "Glukoza jest cukrem prostym."
+      ],
+      [
+        "Z kwasów tłuszczowych",
+        false,
+        "Kwasy tłuszczowe są składnikami lipidów."
+      ],
+      [
+        "Z aminokwasów",
+        true,
+        "Aminokwasy łączą się ze sobą, tworząc łańcuch białkowy."
+      ],
+      [
+        "Z nukleotydów",
+        false,
+        "Nukleotydy budują kwasy nukleinowe."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Które zdanie prawidłowo opisuje białka proste i złożone?",
+    "options": [
+      [
+        "Proste zawierają wyłącznie aminokwasy, a złożone także część niebiałkową.",
+        true,
+        "To prawidłowa różnica między tymi rodzajami białek."
+      ],
+      [
+        "Proste zawierają część niebiałkową, a złożone tylko aminokwasy.",
+        false,
+        "Opisano odwrotnie właściwości obu rodzajów białek."
+      ],
+      [
+        "Proste i złożone są zbudowane wyłącznie z tłuszczów.",
+        false,
+        "Białka są zbudowane z aminokwasów."
+      ],
+      [
+        "Białka złożone nie zawierają łańcucha białkowego.",
+        false,
+        "Białka złożone zawierają łańcuch białkowy i część niebiałkową."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Jaką funkcję pełni hemoglobina?",
+    "options": [
+      [
+        "Magazynuje tlen w mięśniach.",
+        false,
+        "Magazynowanie tlenu w mięśniach jest funkcją mioglobiny."
+      ],
+      [
+        "Buduje włosy i paznokcie.",
+        false,
+        "Włosy i paznokcie buduje keratyna."
+      ],
+      [
+        "Przenosi tlen i dwutlenek węgla we krwi.",
+        true,
+        "Hemoglobina jest białkiem transportowym."
+      ],
+      [
+        "Odpowiada za trawienie białek w żołądku.",
+        false,
+        "Za trawienie białek odpowiada między innymi pepsyna."
+      ]
+    ]
+  },
+  {
+    "type": "multi",
+    "question": "Które czynniki chemiczne mogą powodować denaturację białek? Zaznacz wszystkie poprawne odpowiedzi.",
+    "options": [
+      [
+        "Stężone kwasy i zasady",
+        true,
+        "Stężone kwasy i zasady są czynnikami chemicznymi powodującymi denaturację."
+      ],
+      [
+        "Sole metali ciężkich, np. rtęci",
+        true,
+        "Sole metali ciężkich są czynnikami chemicznymi denaturującymi białka."
+      ],
+      [
+        "Alkohole, np. etanol",
+        true,
+        "Alkohole, w tym etanol, mogą powodować denaturację białek."
+      ],
+      [
+        "Promieniowanie UV",
+        false,
+        "Promieniowanie UV powoduje denaturację, ale jest czynnikiem fizycznym."
+      ]
+    ]
+  },
+  {
+    "type": "tf",
+    "question": "Większość białek rozpuszcza się w wodzie, tworząc roztwór koloidalny.",
+    "options": [
+      [
+        "Prawda",
+        true,
+        "Większość białek tworzy w wodzie roztwór koloidalny."
+      ],
+      [
+        "Fałsz",
+        false,
+        "Stwierdzenie jest prawdziwe – większość białek tworzy roztwory koloidalne."
+      ]
+    ]
+  },
+  {
+    "type": "tf",
+    "question": "Denaturacja białek jest wywoływana wyłącznie przez czynniki chemiczne.",
+    "options": [
+      [
+        "Prawda",
+        false,
+        "Denaturację powodują również czynniki fizyczne."
+      ],
+      [
+        "Fałsz",
+        true,
+        "Denaturację wywołują zarówno czynniki fizyczne, jak i chemiczne."
+      ]
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Co dzieje się z białkiem podczas denaturacji?",
+    "options": [
+      [
+        "Powstaje nowy łańcuch aminokwasów.",
+        false,
+        "Denaturacja nie polega na tworzeniu nowego łańcucha aminokwasów."
+      ],
+      [
+        "Białko traci prawidłową strukturę przestrzenną.",
+        true,
+        "To istota denaturacji – zniszczenie prawidłowej struktury przestrzennej białka."
+      ],
+      [
+        "Białko zawsze zwiększa swoją rozpuszczalność.",
+        false,
+        "Denaturacja może zmieniać rozpuszczalność, ale nie zawsze ją zwiększa."
+      ],
+      [
+        "Białko zawsze wraca do pierwotnej postaci.",
+        false,
+        "Denaturacja może być nieodwracalna."
+      ]
+    ]
+  }
+]
